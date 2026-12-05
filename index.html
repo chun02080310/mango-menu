@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果咖啡館 莿桐 ｜ 喝咖啡環遊世界 MENU</title>
+<meta name="description" content="芒果咖啡館（雲林莿桐）店內菜單：咖啡體驗套餐、單品與配方咖啡、茶飲、勒布杭精選甜點。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ede1;--card:#fbf7ef;--navy:#1e2d5a;--red:#b4262c;--brown:#7a4a2a;--ink:#2b2522;--muted:#6f655c;--line:#d9cdb8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-variant-numeric:lining-nums;font-family:"Noto Serif TC",serif;background:var(--paper);color:var(--ink);line-height:1.75;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+.airmail{height:10px;background:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--paper) 16px 24px,var(--navy) 24px 40px,var(--paper) 40px 48px)}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(244,237,225,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:14px;padding:6px 14px;border:1px solid var(--navy);border-radius:999px;background:var(--card)}
+nav a:active{background:var(--navy);color:#fff}
+/* hero */
+header{text-align:center;padding:34px 0 26px}
+header .logo{width:220px;margin:0 auto 14px;mix-blend-mode:multiply}
+header h1{font-size:clamp(34px,9vw,56px);font-weight:900;color:var(--ink);letter-spacing:.08em;line-height:1.3}
+header .en{font-family:"Playfair Display",serif;color:var(--brown);letter-spacing:.35em;font-size:14px;margin-top:10px}
+header .menu{font-family:"Playfair Display",serif;color:var(--navy);font-size:44px;letter-spacing:.12em;margin:4px 0 8px}
+header .mascot{width:230px;margin:6px auto 0;mix-blend-mode:multiply}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:14px}
+.info a{color:var(--navy)}
+/* sections */
+section{padding:34px 0 10px}
+.sec-title{text-align:center;margin-bottom:20px}
+.sec-title small{display:block;font-family:"Playfair Display",serif;color:var(--red);letter-spacing:.3em;font-size:12px}
+.sec-title h2{font-size:28px;color:var(--navy);font-weight:900;letter-spacing:.08em}
+.sec-title p{color:var(--muted);font-size:14px;margin-top:4px}
+.stars{color:var(--red);letter-spacing:.4em;font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 2px 0 rgba(0,0,0,.03)}
+.lead{text-align:center;font-size:16px}
+.lead b{color:var(--red)}
+.notice{margin:18px auto 0;text-align:center;border:1.5px dashed var(--navy);border-radius:10px;padding:10px;font-weight:600;color:var(--navy);max-width:520px}
+.notice span{color:var(--red)}
+/* tours */
+.tours{display:grid;gap:18px}
+.tour{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.tour::before{content:"";display:block;height:6px;background:repeating-linear-gradient(135deg,var(--red) 0 12px,var(--card) 12px 18px,var(--navy) 18px 30px,var(--card) 30px 36px)}
+.tour .body{padding:18px 20px 20px}
+.tour .no{font-size:13px;color:var(--red);font-weight:600;letter-spacing:.1em}
+.tour h3{font-size:22px;color:var(--navy);font-weight:900;line-height:1.4}
+.tour .meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:8px 0 10px;font-size:14px;color:var(--muted);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:6px 0}
+.tour .price{font-family:"Playfair Display",serif;color:var(--red);font-size:28px;margin-left:auto}
+.dots{letter-spacing:.1em;color:var(--navy)}
+.tour ol,.tour ul{list-style:none;display:grid;gap:8px;margin-top:10px}
+.tour li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.tour li .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;display:grid;place-items:center;margin-top:2px}
+.tour li em{font-style:normal;color:var(--muted);font-size:13px;display:block}
+.tour .pic{background:#efe6d6}
+.ab{display:grid;gap:10px;margin-top:12px}
+.ab div{border-radius:10px;padding:12px 14px;color:#fff}
+.ab .a{background:#3f5a34}.ab .b{background:#7a4a2a}
+.ab strong{font-size:18px}
+.ab span{display:block;font-size:13px;opacity:.9}
+.tea-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.tea-row img{border-radius:8px;mix-blend-mode:multiply;aspect-ratio:1.6;object-fit:cover}
+/* signature */
+.sig{display:grid;gap:20px;align-items:center}
+.sig img{max-height:520px;margin:0 auto;mix-blend-mode:multiply}
+.sig h3{font-size:30px;color:var(--navy);font-weight:900}
+.sig .gold{color:#b07a14;font-weight:900;font-size:20px}
+.sig .price{font-family:"Playfair Display",serif;color:var(--red);font-size:34px}
+/* lists */
+.beans{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.bean{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.bean .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;color:#fff;font-weight:900;font-size:15px}
+.bean h4{font-size:18px;margin-top:4px}
+.bean .roast{font-size:13px;font-weight:600}
+.bean .note{font-size:13px;color:var(--muted)}
+.bean .p{font-family:"Playfair Display",serif;font-size:20px;font-weight:700}
+.light{color:#5d7a2e}.mid{color:#d4661d}.dark{color:var(--red)}
+.bg-light{background:#6e8b37}.bg-mid{background:#df6b1f}.bg-dark{background:#a8322a}
+.brew{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+.brew .card{font-size:14px;padding:14px 16px}
+.brew h5{color:var(--navy);font-size:15px;margin-bottom:4px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row .name{font-weight:900;font-size:18px}
+.row .desc{font-size:13px;color:var(--muted)}
+.row .p{font-family:"Playfair Display",serif;font-size:20px;color:var(--navy);flex:none}
+.tag{display:inline-block;color:#fff;font-weight:900;padding:2px 12px;border-radius:4px;font-size:15px;margin:14px 0 4px}
+.drinks{display:grid;gap:18px}
+.drinks .card{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:start}
+.drinks .card img{mix-blend-mode:multiply;border-radius:8px}
+.drinks h3{color:var(--navy);font-size:18px;margin-bottom:4px}
+/* desserts */
+.feature{display:grid;gap:16px;align-items:center}
+.feature img{border-radius:12px;mix-blend-mode:multiply}
+.award{display:inline-block;border:1px solid #b07a14;color:#8a5f10;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+.feature h3{font-size:30px;font-weight:900;line-height:1.3;margin-top:6px}
+.feature h3 small{display:block;font-size:13px;letter-spacing:.3em;color:var(--muted);font-family:"Playfair Display",serif}
+.flavors{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0;font-size:14px}
+.flavors span{background:#efe6d6;border-radius:8px;padding:4px 10px}
+.feature .price{font-family:"Playfair Display",serif;color:var(--red);font-size:32px}
+.cakes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.cake{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cake img{width:100%;aspect-ratio:1.12;object-fit:cover;mix-blend-mode:multiply}
+.cake .t{padding:10px 12px 12px}
+.cake h4{display:flex;justify-content:space-between;font-size:17px;font-weight:900}
+.cake h4 b{font-family:"Playfair Display",serif;color:var(--brown)}
+.cake p{font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.brand{font-size:14px;color:var(--muted);text-align:center;margin-top:16px}
+/* story */
+.story{text-align:center;font-size:15px}
+.story h2{font-size:26px;color:var(--navy);font-weight:900;line-height:1.5;margin-bottom:14px}
+.story p{margin-bottom:12px}
+.story .motto{color:var(--red);font-size:22px;font-weight:900;letter-spacing:.3em}
+footer{text-align:center;padding:26px 0 40px;font-size:14px;color:var(--muted)}
+footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;text-decoration:none;font-weight:600;padding:10px 22px;border-radius:999px}
+@media (min-width:720px){
+  .tours{grid-template-columns:1fr 1fr}
+  .sig{grid-template-columns:1fr 1fr}
+  .beans{grid-template-columns:repeat(4,1fr)}
+  .brew{grid-template-columns:1fr 1fr}
+  .drinks{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1.1fr 1fr}
+  .cakes{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="airmail"></div>
+
+<header class="wrap">
+  <img class="logo" src="img/logo.png" alt="芒果咖啡 MANGO">
+  <h1>喝咖啡<br>環遊世界</h1>
+  <div class="en">MANGO COFFEE</div>
+  <div class="menu">MENU</div>
+  <div class="stars">★ ★ ★</div>
+  <img class="mascot" src="img/mascot.png" alt="帶您喝咖啡環遊世界">
+  <div class="info">
+    <span>雲林縣莿桐鄉中山路 114 號</span>
+    <a href="tel:055841987">電話 05-584-1987</a>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#tours">咖啡體驗套餐</a>
+  <a href="#signature">招牌特調</a>
+  <a href="#single">單品咖啡</a>
+  <a href="#blend">配方咖啡</a>
+  <a href="#tea">茶飲</a>
+  <a href="#dessert">甜點</a>
+</div></nav>
+
+<main class="wrap">
+
+<section>
+  <div class="sec-title"><small>TRAVEL THE WORLD</small><h2>都特地來了，<br>就多喝幾杯吧。</h2></div>
+  <div class="card lead">
+    <p>芒果咖啡在雲林莿桐，很多客人都是特地開了一段路，專程來找我們喝咖啡。</p>
+    <p>咖啡有趣的地方，就是每一支豆子、每一種沖煮方式，都有不同的個性。</p>
+    <p>因此我們設計了<b>多款咖啡體驗套餐</b>，把每一杯的份量稍微做小一些，讓你一次多喝幾杯、多認識幾種風味。</p>
+    <p style="margin-top:10px">想自己選也可以：<b>20+ 款咖啡基底</b>，手沖・冰滴・拿鐵・奶蓋，<br>單點飲品<b>第二杯起半價</b>。</p>
+  </div>
+  <div class="notice">每人低消一杯飲品 ｜ <span>6 歲以下孩童免低消</span></div>
+</section>
+
+<section id="tours">
+  <div class="sec-title"><small>COFFEE TOURS</small><h2>咖啡體驗套餐</h2><p>小杯量品飲・導遊語言：華語／閩南語</p></div>
+  <div class="tours">
+
+    <article class="tour">
+      <div class="pic"><img src="img/tray1.jpg" alt="初見面的探索之旅"></div>
+      <div class="body">
+        <div class="no">遊程方案 1 ・ 第一次來推薦</div>
+        <h3>《初見面的探索之旅》</h3>
+        <div class="meta"><span>全程 3 款飲品</span><span>咖啡因 <span class="dots">●●●○○○○</span></span><span class="price">$360</span></div>
+        <p>第一次來不知道從哪一杯開始？從單品手沖、經典配方到品牌特調，一次認識芒果咖啡。</p>
+        <ol>
+          <li><span class="n">1</span><div>耶加雪菲水洗（手沖）<em>明亮、乾淨，認識精品咖啡最直接的產區特色</em></div></li>
+          <li><span class="n">2</span><div>鄉巴佬美式咖啡（冰／熱可選）<em>長年經典配方，柑橘、巧克力的熟悉風味</em></div></li>
+          <li><span class="n">3</span><div>芒果咖啡（經典特調）<em>品牌同名特調，酸甜清爽，作為最後一站</em></div></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="tour">
+      <div class="pic"><img src="img/tray2.jpg" alt="我的舒適圈"></div>
+      <div class="body">
+        <div class="no">遊程方案 2</div>
+        <h3>《我的舒適圈》</h3>
+        <div class="meta"><span>全程 4 杯飲品</span><span>咖啡因 <span class="dots">●●●○○○</span></span><span class="price">$380</span></div>
+        <p>你選喜歡的風味，我們幫你挑咖啡。不用選豆子，只要告訴我們喜歡 A 還是 B。</p>
+        <div class="ab">
+          <div class="a"><strong>A 就愛清爽酸甜</strong><span>果香・花香・明亮酸甜｜精選 4 杯當日清爽酸甜系列</span></div>
+          <div class="b"><strong>B 喜歡醇厚不酸</strong><span>堅果・巧克力・厚實低酸｜精選 4 杯當日醇厚低酸系列</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tour">
+      <div class="body">
+        <div class="no">遊程方案 3</div>
+        <h3>《當月份的環遊世界主題》</h3>
+        <div class="meta"><span>全程 4 杯飲品</span><span>咖啡因 <span class="dots">●●●○○○</span></span><span class="price">$450</span></div>
+        <p>每個月換一站，跟著咖啡去旅行。由咖啡師依照當月「環遊世界喝咖啡」主題，精選 4 款咖啡，品飲不同產區、品種與處理法的風味變化。</p>
+        <ol>
+          <li><span class="n" style="width:auto;padding:0 8px;border-radius:6px">2 杯</span><div>手沖<em>不同產區、品種、處理法的香氣與風味</em></div></li>
+          <li><span class="n" style="width:auto;padding:0 8px;border-radius:6px">2 杯</span><div>冰滴<em>以低溫萃取，呈現另一種甜感與層次</em></div></li>
+        </ol>
+        <div class="notice" style="margin-top:14px">旅行好康：遊程當天購買「環遊世界咖啡旅行箱」<br><span>每組現折 $100</span></div>
+      </div>
+    </article>
+
+    <article class="tour">
+      <div class="body">
+        <div class="no">遊程方案 4</div>
+        <h3>《咖啡處理法小旅行》</h3>
+        <div class="meta"><span>全程 5 款飲品</span><span>咖啡因 <span class="dots">●●●○○○</span></span><span class="price">$450</span></div>
+        <p>處理法是影響咖啡風味的重要因素之一。透過小旅行直接比較處理法帶來的風味差異！</p>
+        <ol>
+          <li><span class="n">1</span><div>07 西達摩｜日曬<em>冰滴 20ml</em></div></li>
+          <li><span class="n">2</span><div>02 肯亞｜肯亞式水洗<em>冰滴 20ml</em></div></li>
+          <li><span class="n">3</span><div>06 哥斯大黎加｜蜜處理<em>冰滴 20ml</em></div></li>
+          <li><span class="n">4</span><div>11 哥倫比亞｜特殊發酵<em>冰滴 20ml</em></div></li>
+          <li><span class="n">5</span><div>咖啡醋<em>冰飲 30ml</em></div></li>
+        </ol>
+        <p style="margin-top:10px;font-size:14px">最後從前面 4 款咖啡<b style="color:var(--red)">擇一</b>，由咖啡師現場手沖一杯熱咖啡。</p>
+      </div>
+    </article>
+
+    <article class="tour">
+      <div class="body">
+        <div class="no">遊程方案 5</div>
+        <h3>《台灣咖啡全旅程》</h3>
+        <div class="meta"><span>全程 4 款飲品</span><span>咖啡因 <span class="dots">●○○○○</span></span><span class="price">$365</span></div>
+        <p>從一朵花到一杯咖啡，一趟旅程了解咖啡的 365 天。</p>
+        <div class="tea-row">
+          <img src="img/tea_flower.jpg" alt="咖啡花茶"><img src="img/tea_leaf.jpg" alt="咖啡葉茶"><img src="img/tea_fruit.jpg" alt="咖啡果茶"><img src="img/tea_pour.jpg" alt="台灣咖啡手沖">
+        </div>
+        <ol>
+          <li><span class="n">1</span><div>咖啡花茶<em>咖啡樹上的小白花，花香細緻，回甘悠長</em></div></li>
+          <li><span class="n">2</span><div>咖啡葉茶<em>台灣製茶工藝發酵乾燥，咖啡因含量低，口感溫潤</em></div></li>
+          <li><span class="n">3</span><div>咖啡果茶<em>咖啡果皮日曬乾燥，果乾與龍眼般的甘甜</em></div></li>
+          <li><span class="n">4</span><div>12 號台灣咖啡｜手沖<em>阿里山吾家莊園水洗，明亮清爽帶淡淡茶香</em></div></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="tour">
+      <div class="body">
+        <div class="no">遊程方案 6</div>
+        <h3>《好喝喝三杯》</h3>
+        <div class="meta"><span>全程 3 款飲品</span><span>咖啡因 <span class="dots">●●●○○○</span></span><span class="price">$520</span></div>
+        <ol>
+          <li><span class="n">1</span><div>熱手沖<em>$300 以內單品任選一款，由咖啡師現場手沖</em></div></li>
+          <li><span class="n">2</span><div>無酒精愛爾蘭咖啡<em>芒果咖啡限定特調，無酒精，開車也能喝</em></div></li>
+          <li><span class="n">3</span><div>本日咖啡特調<em>咖啡師依當日風味搭配，給您不同的驚喜</em></div></li>
+        </ol>
+      </div>
+    </article>
+
+  </div>
+  <div class="notice">遊程喝完還不過癮？店內咖啡皆可自選加點，<span>單杯享半價優惠</span></div>
+</section>
+
+<section id="signature">
+  <div class="sig card">
+    <img src="img/mango_coffee.jpg" alt="芒果咖啡">
+    <div>
+      <div class="sec-title" style="text-align:left;margin-bottom:8px"><small>SIGNATURE</small></div>
+      <div style="color:var(--muted)">經典特調</div>
+      <h3>《芒果咖啡》</h3>
+      <p class="gold">特選玉井土芒果</p>
+      <p style="font-weight:900;font-size:18px">搭配鄉巴佬咖啡</p>
+      <p style="margin:10px 0;color:var(--muted)">鄉巴佬咖啡的柑橘巧克力微酸，與土芒果的飽滿香氣完美協調。</p>
+      <div class="price">$250 / 杯</div>
+    </div>
+  </div>
+</section>
+
+<section id="single">
+  <div class="sec-title"><small>SINGLE ORIGIN</small><h2>芒果經典・單品咖啡</h2><p>冰熱皆可（冰滴僅冰飲）</p></div>
+  <div class="beans">
+    <div class="bean"><span class="num bg-dark">01</span><h4>耶加雪菲</h4><div class="roast light">淺焙</div><div class="note">白花、柑橘</div><div class="p dark">$180</div></div>
+    <div class="bean"><span class="num bg-light">02</span><h4>肯亞</h4><div class="roast light">淺焙</div><div class="note">莓果、紅糖</div><div class="p light">$200</div></div>
+    <div class="bean"><span class="num bg-mid">03</span><h4>曼特寧</h4><div class="roast mid">中焙</div><div class="note">黑糖、仙草蜜</div><div class="p mid">$180</div></div>
+    <div class="bean"><span class="num" style="background:#7a3b1d">04</span><h4>瓜地馬拉</h4><div class="roast mid">中焙</div><div class="note">雪茄、苦甜巧克力</div><div class="p" style="color:#7a3b1d">$180</div></div>
+    <div class="bean"><span class="num bg-mid">05</span><h4>印度</h4><div class="roast mid">中焙</div><div class="note">花生、燕麥</div><div class="p mid">$180</div></div>
+    <div class="bean"><span class="num bg-dark">06</span><h4>哥斯大黎加</h4><div class="roast mid">中焙</div><div class="note">糖霜蛋糕、餅乾</div><div class="p dark">$180</div></div>
+    <div class="bean"><span class="num bg-light">07</span><h4>西達摩</h4><div class="roast light">淺焙</div><div class="note">莓果、蜜餞</div><div class="p light">$200</div></div>
+    <div class="bean"><span class="num" style="background:#c43a6a">08</span><h4>巴拿馬藝伎</h4><div class="roast light">淺焙</div><div class="note">茉莉、桃子</div><div class="p" style="color:#c43a6a">$350</div></div>
+    <div class="bean"><span class="num bg-mid">09</span><h4>巴西</h4><div class="roast mid">中焙</div><div class="note">核桃、奶油</div><div class="p mid">$180</div></div>
+    <div class="bean"><span class="num" style="background:#7a3b1d">10</span><h4>薩爾瓦多</h4><div class="roast mid">中焙</div><div class="note">牛奶巧克力、柑橘</div><div class="p" style="color:#7a3b1d">$180</div></div>
+    <div class="bean"><span class="num bg-light">11</span><h4>哥倫比亞</h4><div class="roast light">淺焙</div><div class="note">草莓、水果酒</div><div class="p light">$220</div></div>
+    <div class="bean"><span class="num bg-mid">12</span><h4>台灣</h4><div class="roast mid">中焙</div><div class="note">烏龍茶、紅糖</div><div class="p mid">$250</div></div>
+  </div>
+  <div class="brew">
+    <div class="card"><h5>可選沖煮方式</h5>Espresso（每杯 60ml）・美式咖啡（300ml）・手沖咖啡（250ml）・冰滴咖啡（120ml）</div>
+    <div class="card"><h5>加價升級</h5>做拿鐵 +$20 ・ 加奶蓋 +$30</div>
+  </div>
+</section>
+
+<section id="blend">
+  <div class="sec-title"><small>HOUSE BLEND</small><h2>芒果經典・配方咖啡</h2><p>冰熱皆可</p></div>
+  <div class="card">
+    <span class="tag bg-light" style="margin-top:0">淺焙｜果香清新</span>
+    <div class="row"><div><div class="name">黑妞美莓</div><div class="desc">藍莓・黑巧克力</div></div><div class="p light">$180</div></div>
+    <span class="tag bg-mid">中焙｜平衡順口</span>
+    <div class="row"><div><div class="name">鄉巴佬</div><div class="desc">柑橘・巧克力調性</div></div><div class="p mid">$150</div></div>
+    <div class="row"><div><div class="name">龐德女郎</div><div class="desc">黑糖・奶油・核果</div></div><div class="p mid">$150</div></div>
+    <div class="row"><div><div class="name">森巴女郎</div><div class="desc">核果・奶油・可可</div></div><div class="p mid">$150</div></div>
+    <span class="tag bg-dark">深焙｜濃郁醇厚</span>
+    <div class="row"><div><div class="name">法國佬</div><div class="desc">焦糖・煙燻香料</div></div><div class="p dark">$150</div></div>
+    <div class="row"><div><div class="name">煙燻老爹</div><div class="desc">煙燻・黑巧克力</div></div><div class="p dark">$150</div></div>
+    <div class="row"><div><div class="name">巧克力甜心</div><div class="desc">巧克力・可可調性</div></div><div class="p dark">$150</div></div>
+  </div>
+  <div class="brew">
+    <div class="card"><h5>可選沖煮方式</h5>Espresso（每杯 60ml）・美式咖啡（300ml）・手沖咖啡（250ml）</div>
+    <div class="card"><h5>加價升級</h5>做拿鐵 +$20 ・ 加奶蓋 +$30</div>
+  </div>
+</section>
+
+<section id="tea">
+  <div class="sec-title"><small>DRINKS</small><h2>飲料 MENU</h2><p>做奶茶 +$20 ・ 加奶蓋 +$30</p></div>
+  <div class="drinks">
+    <div class="card">
+      <img src="img/drink_tea.jpg" alt="今天不喝咖啡">
+      <div>
+        <h3>《今天不喝咖啡》</h3>
+        <div class="row"><div><div class="name">阿里山青心烏龍青茶</div><div class="desc">高山青心烏龍，清香甘醇回甘</div></div><div class="p">$200</div></div>
+        <div class="row"><div><div class="name">台茶 21 號紅韻紅茶</div><div class="desc">花果香氣明顯，滋味甘甜順口</div></div><div class="p">$250</div></div>
+        <div class="row"><div><div class="name">台茶 18 號紅玉紅茶</div><div class="desc">肉桂薄荷香氣，滋味濃郁圓潤</div></div><div class="p">$250</div></div>
+        <div class="row"><div><div class="name">台茶 8 號阿薩姆紅茶</div><div class="desc">經典阿薩姆風味，濃厚香醇順口</div></div><div class="p">$200</div></div>
+        <div class="row"><div><div class="name">古樹茶系列</div><div class="desc">嚴選古樹茶，層次豐富耐沖泡</div></div><div class="p">$300</div></div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/drink_herb.jpg" alt="現在不要咖啡因">
+      <div>
+        <h3 style="color:var(--red)">《現在不要咖啡因》</h3>
+        <div class="row"><div><div class="name">伊豆舞女花草茶</div><div class="desc">清新花草香氣，舒緩身心放鬆</div></div><div class="p">$220</div></div>
+        <div class="row"><div><div class="name">小紅帽花果茶</div><div class="desc">莓果香甜酸香，果香層次豐富</div></div><div class="p">$220</div></div>
+        <div class="row"><div><div class="name">睡美人花草茶</div><div class="desc">溫和花草配方，幫助放鬆舒眠</div></div><div class="p">$220</div></div>
+        <div class="row"><div><div class="name">季節鮮榨果汁</div><div class="desc">當季新鮮水果現榨，天然健康</div></div><div class="p">$180</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dessert">
+  <div class="sec-title"><small>LE BRUN PÂTISSERIE</small><h2>精選甜點</h2><p>勒布杭甜品坊・甜點主廚吳廷槐</p></div>
+  <div class="feature card">
+    <img src="img/cake_minamiza.jpg" alt="南座 藝伎歌劇院">
+    <div>
+      <span class="award">2026 第二屆台灣首份甜點指南 榮獲 2 甜</span>
+      <h3>南座 藝伎歌劇院<small>GEISHA OPERA HOUSE</small></h3>
+      <p>以花魁藝伎咖啡重新詮釋經典 Opera，多款藝伎咖啡交織層疊，鳳梨、百香果、荔枝與櫻桃果香，在經典結構中展開華麗演出。</p>
+      <div class="flavors"><span>🍍 鳳梨｜清新酸甜</span><span>百香果｜熱帶奔放</span><span>荔枝｜清甜多汁</span><span>🍒 櫻桃｜尾韻迷人</span></div>
+      <div class="price">$330</div>
+    </div>
+  </div>
+
+  <div class="cakes">
+    <div class="cake"><img src="img/cake_sakura.jpg" alt="櫻花"><div class="t"><h4>櫻花 <b>$240</b></h4><p>草莓的甜美牽著羅勒的微涼，宛如櫻花紛飛的春日戀歌，清新脫俗又讓人一試難忘。</p></div></div>
+    <div class="cake"><img src="img/cake_yuzu.jpg" alt="柚香檸檬塔"><div class="t"><h4>柚香檸檬塔 <b>$200</b></h4><p>柚子與檸檬清爽登場，酸甜中帶果皮香氣，一口喚醒夏日味蕾。</p></div></div>
+    <div class="cake"><img src="img/cake_jasmine.jpg" alt="白茉莉"><div class="t"><h4>白茉莉 <b>$240</b></h4><p>香草慕斯包裹茉莉與莓果的清新香氣，優雅淡雅，如春風拂面。</p></div></div>
+    <div class="cake"><img src="img/cake_guocha.jpg" alt="菓茶"><div class="t"><h4>菓茶 <b>$240</b></h4><p>午後茶香裡藏著果園的秘密，葡萄柚輕盈、烏龍茶深邃，回甘停留在最後一口。</p></div></div>
+    <div class="cake"><img src="img/cake_berry.jpg" alt="莓果"><div class="t"><h4>莓果 <b>$220</b></h4><p>玫瑰與荔枝交融，覆盆子帶出酸甜層次，一口如戀愛般悸動。</p></div></div>
+    <div class="cake"><img src="img/cake_zhixin.jpg" alt="芝心"><div class="t"><h4>芝心 <b>$230</b></h4><p>低調卻深情的東方系甜點，芝麻焙茶的濃厚與松子的脆香，演繹極簡風味的極致。</p></div></div>
+  </div>
+  <p class="brand">這次，想吃不用追到斗南。芒果咖啡精選勒布杭甜品，搭配不同風味的精品咖啡。</p>
+</section>
+
+<section>
+  <div class="card story">
+    <div class="stars">MANGO COFFEE ・ SINCE 2003</div>
+    <h2>從莿桐出發，<br>把咖啡分享得更遠。</h2>
+    <p>芒果咖啡的故事，從雲林莿桐開始。二十多年來，我們始終相信，咖啡不只是風味，也是一種分享。</p>
+    <p>從一支豆子、一杯手沖，到每個月不同國家的風味企劃，我們想做的從來不只是把咖啡端上桌，而是讓更多人透過咖啡，認識不同的土地、文化與故事。</p>
+    <p class="motto">熱情・愛・分享</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <div>芒果咖啡館 MANGO COFFEE ｜ 雲林縣莿桐鄉中山路 114 號 ｜ <a href="tel:055841987" style="color:var(--navy)">05-584-1987</a></div>
+  <a class="line" href="https://go.mangocafebrand.com/line">加入芒果咖啡官方 LINE</a>
+  <div style="margin-top:14px;font-size:12px">TRAVEL THE WORLD THROUGH COFFEE</div>
+</footer>
+<div class="airmail"></div>
+</body>
+</html>
