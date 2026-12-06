@@ -118,6 +118,34 @@ section{padding:34px 0 10px}
 .story .motto{color:var(--red);font-size:22px;font-weight:900;letter-spacing:.3em}
 footer{text-align:center;padding:26px 0 40px;font-size:14px;color:var(--muted)}
 footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;text-decoration:none;font-weight:600;padding:10px 22px;border-radius:999px}
+
+/* 菜單導覽影片（2026-12-06）*/
+.listen{display:inline-block;margin:8px auto 0;font:inherit;font-size:14px;font-weight:600;color:#fff;background:var(--red);border:0;border-radius:999px;padding:6px 16px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.sec-title .listen{display:table;margin:8px auto 0}
+.tour .listen{display:table;margin:6px 0 4px}
+.listen.big{display:block;margin:18px auto 0;font-size:17px;padding:12px 24px;background:var(--navy)}
+.layers{list-style:none;margin:8px 0;display:grid;gap:4px;font-size:15px}
+.layers b{display:inline-block;width:46px;color:var(--red)}
+.now{outline:3px solid var(--red);outline-offset:6px;border-radius:14px;transition:outline-color .3s}
+#guide{position:fixed;right:12px;bottom:12px;z-index:50;width:150px;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.35);display:none;transition:width .25s}
+#guide.open{display:block}
+#guide.full{width:min(78vw,380px)}
+#guide video{width:100%;display:block;aspect-ratio:9/16;background:#000}
+#guide .bar{display:flex;align-items:center;justify-content:space-between;gap:4px;background:var(--navy);color:#fff;font-size:12px;padding:4px 6px}
+#guide .bar button{background:none;border:0;color:#fff;font-size:16px;cursor:pointer;padding:2px 6px}
+#guide .chap{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guide .seg{display:flex;gap:3px;height:14px;align-items:center;background:#111;padding:0 4px;cursor:pointer}
+#guide .seg i{position:relative;height:4px;background:rgba(255,255,255,.35);border-radius:2px;display:block;transition:height .15s}
+#guide .seg i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red);border-radius:2px}
+#guide .seg i.on{height:7px}
+#guide .clist{display:none;max-height:42vh;overflow:auto;background:#fff}
+#guide.full .clist,#guide.list .clist{display:block}
+#guide .clist button{display:flex;gap:8px;align-items:center;width:100%;border:0;border-bottom:1px solid #eee;background:#fff;color:var(--navy);font:inherit;font-size:14px;padding:8px 10px;text-align:left;cursor:pointer}
+#guide .clist button span{font-variant-numeric:tabular-nums;color:#fff;background:var(--navy);border-radius:4px;padding:1px 6px;font-size:12px}
+#guide .clist button.on{background:#fdecec;font-weight:700}
+#guide .clist button.on span{background:var(--red)}
+#guide .chap{cursor:pointer}
+#guide .follow{display:flex;align-items:center;justify-content:center;gap:4px;background:#f4ede1;color:var(--navy);font-size:12px;padding:4px}
 @media (min-width:720px){
   .tours{grid-template-columns:1fr 1fr}
   .sig{grid-template-columns:1fr 1fr}
@@ -143,6 +171,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
     <span>雲林縣莿桐鄉中山路 114 號</span>
     <a href="tel:055841987">電話 05-584-1987</a>
   </div>
+  <button class="listen big" data-ch="歡迎光臨">🎧 聽芒果女王介紹整本菜單</button>
 </header>
 
 <nav><div class="wrap">
@@ -168,13 +197,13 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 </section>
 
 <section id="tours">
-  <div class="sec-title"><small>COFFEE TOURS</small><h2>咖啡體驗套餐</h2><p>小杯量品飲・導遊語言：華語／閩南語</p></div>
+  <div class="sec-title"><small>COFFEE TOURS</small><h2>咖啡體驗套餐</h2><button class="listen" data-ch="遊程套餐">▶ 聽這段</button><p>小杯量品飲・導遊語言：華語／閩南語</p></div>
   <div class="tours">
 
-    <article class="tour">
+    <article class="tour" id="tour1">
       <div class="pic"><img src="img/tray1.jpg" alt="初見面的探索之旅"></div>
       <div class="body">
-        <div class="no">遊程方案 1 ・ 第一次來推薦</div>
+        <div class="no">遊程方案 1 ・ 第一次來推薦</div><button class="listen" data-ch="第一次來">▶ 第一次來聽這段</button>
         <h3>《初見面的探索之旅》</h3>
         <div class="meta"><span>全程 3 款飲品</span><span>咖啡因 <span class="dots">●●●○○○○</span></span><span class="price">$360</span></div>
         <p>第一次來不知道從哪一杯開始？從單品手沖、經典配方到品牌特調，一次認識芒果咖啡。</p>
@@ -186,7 +215,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
       </div>
     </article>
 
-    <article class="tour">
+    <article class="tour" id="tour2">
       <div class="pic"><img src="img/tray2.jpg" alt="我的舒適圈"></div>
       <div class="body">
         <div class="no">遊程方案 2</div>
@@ -270,19 +299,20 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
   <div class="sig card">
     <img src="img/mango_coffee.jpg" alt="芒果咖啡">
     <div>
-      <div class="sec-title" style="text-align:left;margin-bottom:8px"><small>SIGNATURE</small></div>
+      <div class="sec-title" style="text-align:left;margin-bottom:8px"><small>SIGNATURE</small></div><button class="listen" data-ch="招牌特調">▶ 聽這段</button>
       <div style="color:var(--muted)">經典特調</div>
       <h3>《芒果咖啡》</h3>
       <p class="gold">特選玉井土芒果</p>
-      <p style="font-weight:900;font-size:18px">搭配鄉巴佬咖啡</p>
-      <p style="margin:10px 0;color:var(--muted)">鄉巴佬咖啡的柑橘巧克力微酸，與土芒果的飽滿香氣完美協調。</p>
+      <p style="font-weight:900;font-size:18px">搭配鄉巴佬咖啡＋義式手工冰淇淋</p>
+      <ul class="layers"><li><b>上層</b>義式手工冰淇淋</li><li><b>中層</b>鄉巴佬美式咖啡，柑橘巧克力風味</li><li><b>底層</b>玉井土芒果泥</li></ul>
+      <p style="margin:10px 0;color:var(--muted)">邊吃邊喝，冰淇淋、咖啡、芒果泥一層一層，喝起來更有層次。</p>
       <div class="price">$250 / 杯</div>
     </div>
   </div>
 </section>
 
 <section id="single">
-  <div class="sec-title"><small>SINGLE ORIGIN</small><h2>芒果經典・單品咖啡</h2><p>冰熱皆可（冰滴僅冰飲）</p></div>
+  <div class="sec-title"><small>SINGLE ORIGIN</small><h2>芒果經典・單品咖啡</h2><button class="listen" data-ch="單品咖啡">▶ 聽這段</button><p>冰熱皆可（冰滴僅冰飲）</p></div>
   <div class="beans">
     <div class="bean"><span class="num bg-dark">01</span><h4>耶加雪菲</h4><div class="roast light">淺焙</div><div class="note">白花、柑橘</div><div class="p dark">$180</div></div>
     <div class="bean"><span class="num bg-light">02</span><h4>肯亞</h4><div class="roast light">淺焙</div><div class="note">莓果、紅糖</div><div class="p light">$200</div></div>
@@ -304,7 +334,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 </section>
 
 <section id="blend">
-  <div class="sec-title"><small>HOUSE BLEND</small><h2>芒果經典・配方咖啡</h2><p>冰熱皆可</p></div>
+  <div class="sec-title"><small>HOUSE BLEND</small><h2>芒果經典・配方咖啡</h2><button class="listen" data-ch="配方咖啡">▶ 聽這段</button><p>冰熱皆可</p></div>
   <div class="card">
     <span class="tag bg-light" style="margin-top:0">淺焙｜果香清新</span>
     <div class="row"><div><div class="name">黑妞美莓</div><div class="desc">藍莓・黑巧克力</div></div><div class="p light">$180</div></div>
@@ -324,7 +354,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 </section>
 
 <section id="tea">
-  <div class="sec-title"><small>DRINKS</small><h2>飲料 MENU</h2><p>做奶茶 +$20 ・ 加奶蓋 +$30</p></div>
+  <div class="sec-title"><small>DRINKS</small><h2>飲料 MENU</h2><button class="listen" data-ch="茶飲">▶ 聽這段</button><p>做奶茶 +$20 ・ 加奶蓋 +$30</p></div>
   <div class="drinks">
     <div class="card">
       <img src="img/drink_tea.jpg" alt="今天不喝咖啡">
@@ -351,7 +381,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 </section>
 
 <section id="dessert">
-  <div class="sec-title"><small>LE BRUN PÂTISSERIE</small><h2>精選甜點</h2><p>勒布杭甜品坊・甜點主廚吳廷槐</p></div>
+  <div class="sec-title"><small>LE BRUN PÂTISSERIE</small><h2>精選甜點</h2><button class="listen" data-ch="甜點">▶ 聽這段</button><p>勒布杭甜品坊・甜點主廚吳廷槐</p></div>
   <div class="feature card">
     <img src="img/cake_minamiza.jpg" alt="南座 藝伎歌劇院">
     <div>
@@ -392,5 +422,42 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
   <div style="margin-top:14px;font-size:12px">TRAVEL THE WORLD THROUGH COFFEE</div>
 </footer>
 <div class="airmail"></div>
+
+<div id="guide"><video id="gv" src="video/menu-guide.mp4" poster="video/poster.jpg" playsinline preload="metadata"></video>
+  <div class="seg" id="gseg" aria-label="影片段落"></div>
+  <div class="bar"><button id="gplay" aria-label="播放／暫停">⏸</button><span class="chap" id="gchap" title="看全部段落">☰ 菜單導覽</span><button id="gsize" aria-label="放大縮小">⤢</button><button id="gclose" aria-label="關閉">✕</button></div>
+  <div class="clist" id="glist"></div>
+  <label class="follow"><input type="checkbox" id="gfollow" checked>菜單跟著捲動</label></div>
+<script>
+(function(){
+  var CH={"歡迎光臨": 0, "第一次來": 19.24, "遊程套餐": 51.94, "招牌特調": 137.95, "單品咖啡": 154.96, "配方咖啡": 207.32, "茶飲": 230.2, "甜點": 250.37, "歡迎再來": 280.28};
+  var MAP={"歡迎光臨":"header","第一次來":"#tour1","遊程套餐":"#tour2","招牌特調":"#signature","單品咖啡":"#single","配方咖啡":"#blend","茶飲":"#tea","甜點":"#dessert","歡迎再來":"footer"};
+  var names=Object.keys(CH).sort(function(a,b){return CH[a]-CH[b]});
+  var g=document.getElementById('guide'),v=document.getElementById('gv'),lab=document.getElementById('gchap'),fol=document.getElementById('gfollow'),cur=null;
+  var TOT=289.45,seg=document.getElementById('gseg'),list=document.getElementById('glist'),bars={},rows={};
+  function mmss(t){t=Math.floor(t);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
+  names.forEach(function(n,i){var end=i+1<names.length?CH[names[i+1]]:TOT;
+    var b=document.createElement('i');b.style.flex=(end-CH[n]);b.title=n;b.appendChild(document.createElement('b'));seg.appendChild(b);bars[n]=[b,CH[n],end];
+    var r=document.createElement('button');r.innerHTML='<span>'+mmss(CH[n])+'</span>'+n;r.onclick=function(){go(n)};list.appendChild(r);rows[n]=r});
+  seg.addEventListener('click',function(e){var x=e.clientX-seg.getBoundingClientRect().left,w=seg.clientWidth;v.currentTime=Math.max(0,Math.min(TOT-0.5,x/w*(v.duration||TOT)));v.play()});
+  function paint(){var t=v.currentTime;names.forEach(function(n){var a=bars[n],p=Math.max(0,Math.min(1,(t-a[1])/(a[2]-a[1])));a[0].firstChild.style.width=(p*100)+'%';a[0].classList.toggle('on',n===cur);rows[n].classList.toggle('on',n===cur)})}
+  v.addEventListener('timeupdate',paint);v.addEventListener('seeked',paint);
+  lab.onclick=function(){g.classList.toggle('list')};
+  function el(n){return document.querySelector(MAP[n])}
+  function go(n){g.classList.add('open');var t=CH[n]+0.15;function j(){v.currentTime=t;v.play();show(n,true)}if(v.readyState<1){v.addEventListener('loadedmetadata',j,{once:true});v.load()}else j()}
+  function show(n,force){if(n===cur&&!force)return;cur=n;lab.textContent='☰ '+n;
+    document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')});
+    var e=el(n);if(!e)return;e.classList.add('now');
+    if(fol.checked)e.scrollIntoView({behavior:'smooth',block:'start'})}
+  document.querySelectorAll('.listen').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.ch)})});
+  v.addEventListener('timeupdate',function(){var t=v.currentTime,n=names[0];names.forEach(function(x){if(t>=CH[x])n=x});show(n,false)});
+  v.addEventListener('play',function(){document.getElementById('gplay').textContent='⏸'});
+  v.addEventListener('pause',function(){document.getElementById('gplay').textContent='▶'});
+  v.addEventListener('ended',function(){document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')})});
+  document.getElementById('gplay').onclick=function(){v.paused?v.play():v.pause()};
+  document.getElementById('gsize').onclick=function(){g.classList.toggle('full')};
+  document.getElementById('gclose').onclick=function(){v.pause();g.classList.remove('open');document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')});cur=null};
+})();
+</script>
 </body>
 </html>
