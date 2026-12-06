@@ -142,6 +142,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 #guide.full .clist,#guide.list .clist{display:block}
 #guide .clist button{display:flex;gap:8px;align-items:center;width:100%;border:0;border-bottom:1px solid #eee;background:#fff;color:var(--navy);font:inherit;font-size:14px;padding:8px 10px;text-align:left;cursor:pointer}
 #guide .clist button span{font-variant-numeric:tabular-nums;color:#fff;background:var(--navy);border-radius:4px;padding:1px 6px;font-size:12px}
+#guide .clist em{font-style:normal;display:flex;flex-direction:column;line-height:1.3}#guide .clist small{font-size:12px;color:#667;font-weight:400}
 #guide .clist button.on{background:#fdecec;font-weight:700}
 #guide .clist button.on span{background:var(--red)}
 #guide .chap{cursor:pointer}
@@ -434,11 +435,12 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
   var MAP={"歡迎光臨":"header","第一次來":"#tour1","遊程套餐":"#tour2","招牌特調":"#signature","單品咖啡":"#single","配方咖啡":"#blend","茶飲":"#tea","甜點":"#dessert","歡迎再來":"footer"};
   var names=Object.keys(CH).sort(function(a,b){return CH[a]-CH[b]});
   var g=document.getElementById('guide'),v=document.getElementById('gv'),lab=document.getElementById('gchap'),fol=document.getElementById('gfollow'),cur=null;
+  var DESC={"歡迎光臨":"開場，怎麼用這份導覽","第一次來":"推薦「初見面」套餐，三杯認識芒果","遊程套餐":"其他 5 種套餐，小杯喝更多款","招牌特調":"芒果咖啡三層：芒果泥＋鄉巴佬＋冰淇淋","單品咖啡":"1～12 號產地豆、喝法、加奶蓋","配方咖啡":"黑妞美莓、鄉巴佬等自家配方","茶飲":"台灣好茶、不含咖啡因的飲料","甜點":"勒布杭甜點，南座藝伎歌劇院","歡迎再來":"結尾"};
   var TOT=289.45,seg=document.getElementById('gseg'),list=document.getElementById('glist'),bars={},rows={};
   function mmss(t){t=Math.floor(t);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
   names.forEach(function(n,i){var end=i+1<names.length?CH[names[i+1]]:TOT;
     var b=document.createElement('i');b.style.flex=(end-CH[n]);b.title=n;b.appendChild(document.createElement('b'));seg.appendChild(b);bars[n]=[b,CH[n],end];
-    var r=document.createElement('button');r.innerHTML='<span>'+mmss(CH[n])+'</span>'+n;r.onclick=function(){go(n)};list.appendChild(r);rows[n]=r});
+    var r=document.createElement('button');r.innerHTML='<span>'+mmss(CH[n])+'</span><em><strong>'+n+'</strong><small>'+DESC[n]+'</small></em>';r.onclick=function(){go(n)};list.appendChild(r);rows[n]=r});
   seg.addEventListener('click',function(e){var x=e.clientX-seg.getBoundingClientRect().left,w=seg.clientWidth;v.currentTime=Math.max(0,Math.min(TOT-0.5,x/w*(v.duration||TOT)));v.play()});
   function paint(){var t=v.currentTime;names.forEach(function(n){var a=bars[n],p=Math.max(0,Math.min(1,(t-a[1])/(a[2]-a[1])));a[0].firstChild.style.width=(p*100)+'%';a[0].classList.toggle('on',n===cur);rows[n].classList.toggle('on',n===cur)})}
   v.addEventListener('timeupdate',paint);v.addEventListener('seeked',paint);
