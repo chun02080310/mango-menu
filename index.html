@@ -132,26 +132,25 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
 .layers{list-style:none;margin:8px 0;display:grid;gap:4px;font-size:15px}
 .layers b{display:inline-block;width:46px;color:var(--red)}
 .now{outline:3px solid var(--red);outline-offset:6px;border-radius:14px;transition:outline-color .3s}
-#guide{position:fixed;right:12px;bottom:12px;z-index:50;width:150px;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.35);display:none;transition:width .25s}
-#guide.open{display:block}
-#guide.full,#guide.list{width:min(78vw,380px)}
+#guide{padding:28px 0 8px}
+#guide .gbox{display:flex;gap:22px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+#guide .vwrap{width:min(100%,340px);flex:none;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 #guide video{width:100%;display:block;aspect-ratio:9/16;background:#000}
-#guide .bar{display:flex;align-items:center;justify-content:space-between;gap:4px;background:var(--navy);color:#fff;font-size:12px;padding:4px 6px}
-#guide .bar button{background:none;border:0;color:#fff;font-size:16px;cursor:pointer;padding:2px 6px}
-#guide .chap{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#guide .seg{display:flex;gap:3px;height:14px;align-items:center;background:#111;padding:0 4px;cursor:pointer}
-#guide .seg i{position:relative;height:4px;background:rgba(255,255,255,.35);border-radius:2px;display:block;transition:height .15s}
-#guide .seg i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red);border-radius:2px}
-#guide .seg i.on{height:7px}
-#guide .clist{display:none;max-height:42vh;overflow:auto;background:#fff}
-#guide.full .clist,#guide.list .clist{display:block}
-#guide .clist button{display:flex;gap:8px;align-items:center;width:100%;border:0;border-bottom:1px solid #eee;background:#fff;color:var(--navy);font:inherit;font-size:14px;padding:8px 10px;text-align:left;cursor:pointer}
-#guide .clist button span{font-variant-numeric:tabular-nums;color:#fff;background:var(--navy);border-radius:4px;padding:1px 6px;font-size:12px}
-#guide .clist em{font-style:normal;display:flex;flex-direction:column;line-height:1.3}#guide .clist small{font-size:12px;color:#667;font-weight:400}
+#guide .side{flex:1;min-width:260px;max-width:440px}
+#guide .seg{display:flex;gap:3px;height:16px;align-items:center;cursor:pointer;margin:0 0 10px}
+#guide .seg i{position:relative;height:5px;background:#d9d2c4;border-radius:3px;display:block;transition:height .15s}
+#guide .seg i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red);border-radius:3px}
+#guide .seg i.on{height:9px}
+#guide .clist{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e6dfd2}
+#guide .clist button{display:flex;gap:10px;align-items:center;width:100%;border:0;border-bottom:1px solid #eee;background:#fff;color:var(--navy);font:inherit;font-size:15px;padding:9px 12px;text-align:left;cursor:pointer}
+#guide .clist button:last-child{border-bottom:0}
+#guide .clist button span{font-variant-numeric:tabular-nums;color:#fff;background:var(--navy);border-radius:4px;padding:1px 7px;font-size:12px}
+#guide .clist em{font-style:normal;display:flex;flex-direction:column;line-height:1.35}#guide .clist small{font-size:12px;color:#667;font-weight:400}
 #guide .clist button.on{background:#fdecec;font-weight:700}
 #guide .clist button.on span{background:var(--red)}
-#guide .chap{cursor:pointer}
-#guide .follow{display:flex;align-items:center;justify-content:center;gap:4px;background:#f4ede1;color:var(--navy);font-size:12px;padding:4px}
+#mini{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:50;display:none;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:6px 8px 6px 14px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:nowrap}
+#mini.show{display:flex}#mini button{border:0;border-radius:999px;font:inherit;font-size:13px;padding:4px 10px;cursor:pointer;background:#fff;color:var(--navy)}
+#guide .tip{font-size:13px;color:var(--muted);margin:0 0 8px}
 @media (min-width:720px){
   .tours{grid-template-columns:1fr 1fr}
   .sig{grid-template-columns:1fr 1fr}
@@ -183,6 +182,7 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
 
 <nav><div class="wrap">
   <a href="#tours">咖啡體驗套餐</a>
+  <a href="#guide">🎧 導覽影片</a>
   <a href="#signature">招牌特調</a>
   <a href="#single">單品咖啡</a>
   <a href="#blend">配方咖啡</a>
@@ -190,6 +190,18 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
   <a href="#dessert">甜點</a>
   <a href="#contact">聯絡／LINE</a>
 </div></nav>
+<section id="guide" class="wrap">
+  <div class="sec-title"><small>MENU GUIDE</small><h2>芒果女王帶你看菜單</h2><p>想聽哪一段，點右邊（手機在下面）的段落就好</p></div>
+  <div class="gbox">
+    <div class="vwrap"><video id="gv" src="video/menu-guide.mp4" poster="video/poster.jpg" playsinline controls preload="metadata"></video></div>
+    <div class="side">
+      <div class="seg" id="gseg" aria-label="影片段落"></div>
+      <div class="clist" id="glist"></div>
+    </div>
+  </div>
+</section>
+<div id="mini"><span>🎧 正在介紹：<b id="mname"></b></span><button id="mpause">暫停</button><button id="mback">看影片</button></div>
+
 
 <main class="wrap">
 
@@ -447,41 +459,30 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
 </footer>
 <div class="airmail"></div>
 
-<div id="guide"><video id="gv" src="video/menu-guide.mp4" poster="video/poster.jpg" playsinline preload="metadata"></video>
-  <div class="seg" id="gseg" aria-label="影片段落"></div>
-  <div class="bar"><button id="gplay" aria-label="播放／暫停">⏸</button><span class="chap" id="gchap" title="看全部段落">☰ 菜單導覽</span><button id="gsize" aria-label="放大縮小">⤢</button><button id="gclose" aria-label="關閉">✕</button></div>
-  <div class="clist" id="glist"></div>
-  <label class="follow"><input type="checkbox" id="gfollow" checked>菜單跟著捲動</label></div>
 <script>
 (function(){
   var CH={"歡迎光臨": 0, "第一次來": 19.24, "遊程套餐": 51.94, "招牌特調": 137.95, "單品咖啡": 154.96, "配方咖啡": 207.32, "茶飲": 230.2, "甜點": 250.37, "歡迎再來": 280.28};
   var MAP={"歡迎光臨":"header","第一次來":"#tour1","遊程套餐":"#tour2","招牌特調":"#signature","單品咖啡":"#single","配方咖啡":"#blend","茶飲":"#tea","甜點":"#dessert","歡迎再來":"footer"};
   var names=Object.keys(CH).sort(function(a,b){return CH[a]-CH[b]});
-  var g=document.getElementById('guide'),v=document.getElementById('gv'),lab=document.getElementById('gchap'),fol=document.getElementById('gfollow'),cur=null;
+  var g=document.getElementById('guide'),v=document.getElementById('gv'),cur=null;
   var DESC={"歡迎光臨":"開場，怎麼用這份導覽","第一次來":"推薦「初見面」套餐，三杯認識芒果","遊程套餐":"其他 5 種套餐，小杯喝更多款","招牌特調":"芒果咖啡三層：芒果泥＋鄉巴佬＋冰淇淋","單品咖啡":"1～12 號產地豆、喝法、加奶蓋","配方咖啡":"黑妞美莓、鄉巴佬等自家配方","茶飲":"台灣好茶、不含咖啡因的飲料","甜點":"勒布杭甜點，南座藝伎歌劇院","歡迎再來":"結尾"};
   var TOT=289.45,seg=document.getElementById('gseg'),list=document.getElementById('glist'),bars={},rows={};
   function mmss(t){t=Math.floor(t);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
   names.forEach(function(n,i){var end=i+1<names.length?CH[names[i+1]]:TOT;
     var b=document.createElement('i');b.style.flex=(end-CH[n]);b.title=n;b.appendChild(document.createElement('b'));seg.appendChild(b);bars[n]=[b,CH[n],end];
-    var r=document.createElement('button');r.innerHTML='<span>'+mmss(CH[n])+'</span><em><strong>'+n+'</strong><small>'+DESC[n]+'</small></em>';r.onclick=function(){go(n)};list.appendChild(r);rows[n]=r});
+    var r=document.createElement('button');r.innerHTML='<span>'+mmss(CH[n])+'</span><em><strong>'+n+'</strong><small>'+DESC[n]+'</small></em>';r.onclick=function(){go(n,false)};list.appendChild(r);rows[n]=r});
   seg.addEventListener('click',function(e){var x=e.clientX-seg.getBoundingClientRect().left,w=seg.clientWidth;v.currentTime=Math.max(0,Math.min(TOT-0.5,x/w*(v.duration||TOT)));v.play()});
   function paint(){var t=v.currentTime;names.forEach(function(n){var a=bars[n],p=Math.max(0,Math.min(1,(t-a[1])/(a[2]-a[1])));a[0].firstChild.style.width=(p*100)+'%';a[0].classList.toggle('on',n===cur);rows[n].classList.toggle('on',n===cur)})}
   v.addEventListener('timeupdate',paint);v.addEventListener('seeked',paint);
-  lab.onclick=function(){g.classList.toggle('list')};
-  function el(n){return document.querySelector(MAP[n])}
-  function go(n){g.classList.add('open');var t=CH[n]+0.15;function j(){v.currentTime=t;v.play();show(n,true)}if(v.readyState<1){v.addEventListener('loadedmetadata',j,{once:true});v.load()}else j()}
-  function show(n,force){if(n===cur&&!force)return;cur=n;lab.textContent='☰ '+n;
-    document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')});
-    var e=el(n);if(!e)return;e.classList.add('now');
-    if(fol.checked)e.scrollIntoView({behavior:'smooth',block:'start'})}
-  document.querySelectorAll('.listen').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.ch)})});
+  function go(n,scroll){if(scroll)g.scrollIntoView({behavior:'smooth',block:'start'});var t=CH[n]+0.15;function j(){v.currentTime=t;v.play();show(n,true)}if(v.readyState<1){v.addEventListener('loadedmetadata',j,{once:true});v.load()}else j()}
+  function show(n,force){if(n===cur&&!force)return;cur=n;paint()}
+  var mini=document.getElementById('mini'),mname=document.getElementById('mname'),mp=document.getElementById('mpause'),vis=true;
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting;upd()},{threshold:0.25}).observe(v);
+  function upd(){mini.classList.toggle('show',!vis&&!v.paused);mname.textContent=cur||'';}
+  v.addEventListener('play',upd);v.addEventListener('pause',upd);v.addEventListener('ended',upd);v.addEventListener('timeupdate',upd);
+  mp.onclick=function(){v.pause()};document.getElementById('mback').onclick=function(){g.scrollIntoView({behavior:'smooth',block:'start'})};
+  document.querySelectorAll('.listen').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.ch,true)})});
   v.addEventListener('timeupdate',function(){var t=v.currentTime,n=names[0];names.forEach(function(x){if(t>=CH[x])n=x});show(n,false)});
-  v.addEventListener('play',function(){document.getElementById('gplay').textContent='⏸'});
-  v.addEventListener('pause',function(){document.getElementById('gplay').textContent='▶'});
-  v.addEventListener('ended',function(){document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')})});
-  document.getElementById('gplay').onclick=function(){v.paused?v.play():v.pause()};
-  document.getElementById('gsize').onclick=function(){g.classList.toggle('full')};
-  document.getElementById('gclose').onclick=function(){v.pause();g.classList.remove('open');document.querySelectorAll('.now').forEach(function(e){e.classList.remove('now')});cur=null};
 })();
 </script>
 </body>
