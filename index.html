@@ -199,7 +199,7 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
 <section id="guide" class="wrap">
   <div class="sec-title"><small>MENU GUIDE</small><h2>芒果女王帶你看菜單</h2><p>想聽哪一段，點影片旁邊（手機在影片下面）的段落清單就會跳過去；往下滑看菜單，介紹會繼續播</p></div>
   <div class="gbox">
-    <div class="vwrap"><video id="gv" src="video/menu-guide.mp4?v=2" poster="video/poster.jpg" playsinline controls preload="metadata"></video></div>
+    <div class="vwrap"><video id="gv" src="video/menu-guide.mp4?v=3" poster="video/poster.jpg" playsinline controls preload="metadata"></video></div>
     <div class="side">
       <div class="seg" id="gseg" aria-label="影片段落"></div>
       <div class="clist" id="glist"></div>
@@ -467,12 +467,12 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
 
 <script>
 (function(){
-  var CH={"歡迎光臨": 0, "第一次來": 19.24, "遊程套餐": 51.94, "招牌特調": 137.95, "單品咖啡": 154.96, "配方咖啡": 210.3, "茶飲": 233.18, "甜點": 253.35, "歡迎再來": 283.26};
+  var CH={"歡迎光臨": 0, "第一次來": 19.24, "遊程套餐": 51.94, "招牌特調": 137.95, "單品咖啡": 154.96, "配方咖啡": 211.53, "茶飲": 234.41, "甜點": 254.58, "歡迎再來": 284.49};
   var MAP={"歡迎光臨":"header","第一次來":"#tour1","遊程套餐":"#tour2","招牌特調":"#signature","單品咖啡":"#single","配方咖啡":"#blend","茶飲":"#tea","甜點":"#dessert","歡迎再來":"footer"};
   var names=Object.keys(CH).sort(function(a,b){return CH[a]-CH[b]});
   var g=document.getElementById('guide'),v=document.getElementById('gv'),cur=null;
   var DESC={"歡迎光臨":"開場，怎麼用這份導覽","第一次來":"推薦「初見面」套餐，三杯認識芒果","遊程套餐":"其他 5 種套餐，小杯喝更多款","招牌特調":"芒果咖啡三層：芒果泥＋鄉巴佬＋冰淇淋","單品咖啡":"1～12 號產地豆、喝法、加奶蓋","配方咖啡":"黑妞美莓、鄉巴佬等自家配方","茶飲":"台灣好茶、不含咖啡因的飲料","甜點":"勒布杭甜點，南座藝伎歌劇院","歡迎再來":"結尾"};
-  var TOT=292.43,seg=document.getElementById('gseg'),list=document.getElementById('glist'),bars={},rows={};
+  var TOT=293.66,seg=document.getElementById('gseg'),list=document.getElementById('glist'),bars={},rows={};
   function mmss(t){t=Math.floor(t);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
   names.forEach(function(n,i){var end=i+1<names.length?CH[names[i+1]]:TOT;
     var b=document.createElement('i');b.style.flex=(end-CH[n]);b.title=n;b.appendChild(document.createElement('b'));seg.appendChild(b);bars[n]=[b,CH[n],end];
