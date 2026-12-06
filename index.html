@@ -117,7 +117,11 @@ section{padding:34px 0 10px}
 .story p{margin-bottom:12px}
 .story .motto{color:var(--red);font-size:22px;font-weight:900;letter-spacing:.3em}
 footer{text-align:center;padding:26px 0 40px;font-size:14px;color:var(--muted)}
-footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;text-decoration:none;font-weight:600;padding:10px 22px;border-radius:999px}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:6px 0 18px}
+footer .lk{display:inline-block;color:#fff;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px;font-size:15px}
+footer .lk.web{background:var(--navy)}footer .lk.fb{background:#1877f2}footer .lk.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}footer .lk.line{background:#06c755}
+footer .shop{display:inline-block;background:#fff;border:2px dashed var(--navy);border-radius:14px;padding:12px 22px;margin:0 6px 10px;text-align:left}
+footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{margin:4px 0}footer .shop a{color:var(--navy);text-decoration:none}
 
 /* 菜單導覽影片（2026-12-06）*/
 .listen{display:inline-block;margin:8px auto 0;font:inherit;font-size:14px;font-weight:600;color:#fff;background:var(--red);border:0;border-radius:999px;padding:6px 16px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.15)}
@@ -182,6 +186,7 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
   <a href="#blend">配方咖啡</a>
   <a href="#tea">茶飲</a>
   <a href="#dessert">甜點</a>
+  <a href="#contact">聯絡／LINE</a>
 </div></nav>
 
 <main class="wrap">
@@ -417,10 +422,19 @@ footer .line{display:inline-block;margin-top:10px;background:#06c755;color:#fff;
 
 </main>
 
-<footer class="wrap">
-  <div>芒果咖啡館 MANGO COFFEE ｜ 雲林縣莿桐鄉中山路 114 號 ｜ <a href="tel:055841987" style="color:var(--navy)">05-584-1987</a></div>
-  <a class="line" href="https://go.mangocafebrand.com/line">加入芒果咖啡官方 LINE</a>
-  <div style="margin-top:14px;font-size:12px">TRAVEL THE WORLD THROUGH COFFEE</div>
+<footer class="wrap" id="contact">
+  <div class="sec-title"><small>CONTACT</small><h2>找到芒果咖啡</h2></div>
+  <div class="links">
+    <a class="lk web" href="https://go.mangocafebrand.com/home" target="_blank" rel="noopener">🛒 芒果官網</a>
+    <a class="lk fb" href="https://www.facebook.com/mango5841987" target="_blank" rel="noopener">Facebook</a>
+    <a class="lk line" href="https://go.mangocafebrand.com/line" target="_blank" rel="noopener">官方 LINE@</a>
+  </div>
+  <div class="shop">
+    <h3>莿桐門市</h3>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%8E%BF%E6%A1%90%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF114%E8%99%9F" target="_blank" rel="noopener">📍 雲林縣莿桐鄉中山路 114 號</a></p>
+    <p><a href="tel:055841987">📞 05-584-1987</a></p>
+  </div>
+  <div style="margin-top:14px;font-size:12px">芒果咖啡館 MANGO COFFEE ・ TRAVEL THE WORLD THROUGH COFFEE</div>
 </footer>
 <div class="airmail"></div>
 
