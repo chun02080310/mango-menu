@@ -504,10 +504,10 @@ footer .shop h3{margin:0 0 6px;color:var(--navy);font-size:17px}footer .shop p{m
       document.querySelectorAll('[alt],[title],[aria-label]').forEach(function(e){if(e.classList.contains('langbtn'))return;['alt','title','aria-label'].forEach(function(a){var v=e.getAttribute(a);if(v&&D[v]!==undefined){oattr.push([e,a,v]);e.setAttribute(a,D[v])}})});
       document.title=D[otitle]||otitle}
     btns.forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
-    try{localStorage.setItem('mlang',l)}catch(e){}}
+    }
   window.mangoT=function(k){var D=T[L];return D&&D[k]!==undefined?D[k]:k};
   btns.forEach(function(b){b.onclick=function(){setLang(b.dataset.lang)}});
-  var want=(location.search.match(/lang=(en|zh|ja)/)||[])[1];try{want=want||localStorage.getItem('mlang')}catch(e){}
+  try{localStorage.removeItem('mlang')}catch(e){}var want=(location.search.match(/lang=(en|ja)/)||[])[1];
   if(want)setLang(want);
 })();
 </script>
